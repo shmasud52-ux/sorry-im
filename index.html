@@ -1,59 +1,43 @@
 <!doctype html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#210b17">
-<title>একটু হাসবে, প্লিজ? ♡</title>
+<title>I'm sorry</title>
 <style>
-@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;1,600&display=swap');
-:root{color-scheme:dark;--pink:#ff8eae;--rose:#ff547e}
-*{box-sizing:border-box}body{margin:0;min-height:100svh;color:#fff3f6;font-family:'Hind Siliguri',sans-serif;background:radial-gradient(ellipse at 50% 10%,#61233d 0,#301326 42%,#160b16 100%);overflow-x:hidden}
-body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.25;background-image:radial-gradient(#ffd7e4 1px,transparent 1px);background-size:37px 37px;mask-image:linear-gradient(to bottom,black,transparent)}
-.glow{position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(90px);opacity:.22;pointer-events:none}.g1{background:#ff4d82;top:10%;left:-100px}.g2{background:#a83a9c;right:-120px;bottom:5%}
-main{position:relative;width:min(100% - 32px,720px);margin:auto;padding:56px 0 42px;text-align:center}
-.kicker{letter-spacing:3px;text-transform:uppercase;color:#ffc1d2;font-size:11px}
-h1{font-size:clamp(34px,8vw,58px);line-height:1.18;margin:14px 0 8px;font-weight:700;text-shadow:0 5px 35px #ff5d8b55}
-.sub{color:#eac8d3;font-size:16px;margin:0 auto 25px;max-width:460px}
-.gif-wrap{width:190px;height:190px;margin:24px auto 20px;border-radius:28px;padding:7px;background:linear-gradient(140deg,#ffb3c8,#9c4969,#ff6b91);box-shadow:0 18px 55px #0007,0 0 40px #ff7ca333;transform:rotate(-2deg);overflow:hidden}
+*{box-sizing:border-box}
+body{margin:0;min-height:100svh;display:grid;place-items:center;overflow:hidden;color:#fff3f6;font-family:Georgia,serif;background:radial-gradient(ellipse at 50% 15%,#61233d 0,#301326 48%,#160b16 100%)}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#ffd7e4 1px,transparent 1px);background-size:37px 37px}
+.glow{position:fixed;width:260px;height:260px;border-radius:50%;filter:blur(90px);opacity:.24;pointer-events:none;background:#ff4d82;top:8%;left:-100px}
+main{position:relative;text-align:center;padding:32px 20px;width:min(100%,430px);animation:appear 1s ease both}
+h1{font-size:clamp(42px,12vw,64px);font-weight:600;font-style:italic;margin:0 0 28px;color:#ffd1df;text-shadow:0 5px 35px #ff5d8b66}
+.gif-wrap{width:220px;height:220px;margin:0 auto 30px;border-radius:28px;padding:7px;background:linear-gradient(140deg,#ffb3c8,#9c4969,#ff6b91);box-shadow:0 18px 55px #0007,0 0 40px #ff7ca333;transform:rotate(-2deg);overflow:hidden}
 .gif-wrap img{width:100%;height:100%;object-fit:cover;border-radius:22px}
-.btn{border:0;border-radius:999px;padding:14px 25px;font:600 16px 'Hind Siliguri',sans-serif;color:#421323;background:linear-gradient(110deg,#ffd2df,#ff7fa5);box-shadow:0 8px 28px #ff679455;cursor:pointer;transition:.2s}
-.btn:active{transform:scale(.96)}.btn.secondary{background:#ffffff12;color:#ffe5ec;border:1px solid #ffffff35;box-shadow:none}
-.actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:26px 0}
-.letter{display:none;text-align:left;margin:30px auto 0;padding:25px 24px;border:1px solid #ffc2d52b;border-radius:24px;background:linear-gradient(145deg,#ffffff12,#ffffff06);box-shadow:inset 0 1px #ffffff15,0 20px 60px #0003;backdrop-filter:blur(14px);animation:rise .7s ease both}
-.letter.show{display:block}.letter h2{text-align:center;color:#ffc0d2;margin:0 0 16px;font-size:25px}.letter p{color:#f7dce5;line-height:1.9;margin:10px 0;font-size:16px}.sign{text-align:right;color:#ffb2c8!important;margin-top:20px!important}
-.note{font-size:12px;color:#cdaeba;margin-top:36px}
-.heart{position:fixed;bottom:-30px;color:#ff91b1;opacity:0;animation:float 8s linear infinite;pointer-events:none}
-@keyframes float{0%{transform:translateY(0) rotate(0);opacity:0}15%{opacity:.65}100%{transform:translateY(-110vh) rotate(35deg);opacity:0}}
-@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
-@media(min-width:650px){main{padding-top:72px}.letter{padding:32px 38px}}
+button{border:0;border-radius:999px;padding:14px 34px;font:600 17px Georgia,serif;color:#421323;background:linear-gradient(110deg,#ffd2df,#ff7fa5);box-shadow:0 8px 28px #ff679455;cursor:pointer;transition:transform .2s}
+button:active{transform:scale(.95)}
+.heart{position:fixed;bottom:-30px;color:#ff91b1;pointer-events:none;animation:float 4s linear forwards}
+@keyframes float{0%{transform:translateY(0) scale(.7);opacity:0}15%{opacity:.9}100%{transform:translateY(-110vh) scale(1.3) rotate(35deg);opacity:0}}
+@keyframes appear{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}}
 </style>
 </head>
-<body><div class="glow g1"></div><div class="glow g2"></div>
+<body>
+<div class="glow"></div>
 <main>
-<div class="kicker">একটা ছোট্ট অনুরোধ ♡</div>
-<h1>রাগ করে থেকো না, প্লিজ…</h1>
-<p class="sub">ভুল হলে সরি। তোমার মন খারাপের কারণ হতে চাইনি একদমই।</p>
+<h1>I'm sorry</h1>
 <div class="gif-wrap"><img src="https://media.tenor.com/0XxZLMzjYV0AAAAj/dudu-crying-texting.gif" alt="Dudu crying and texting GIF"></div>
-<p style="color:#ffc1d2;margin:0">এই যে… এমন করে কাঁদছি 🥺</p>
-<div class="actions">
-<button class="btn" id="open">আমার কথাটা শুনবে? 💌</button>
-<button class="btn secondary" id="hug">একটা ভার্চুয়াল হাগ ♡</button>
-</div>
-<section class="letter" id="letter" aria-live="polite">
-<h2>তোমার জন্য ছোট্ট একটা চিঠি</h2>
-<p>শোনো,</p>
-<p>আমি জানি, আমার কোনো কথা বা কাজে তোমার মন খারাপ হয়ে থাকতে পারে। সত্যিই যদি কষ্ট দিয়ে থাকি, মন থেকে সরি। তোমার অনুভূতিগুলো আমার কাছে গুরুত্বপূর্ণ।</p>
-<p>আমি চাই না একটা ভুল বোঝাবুঝি আমাদের সুন্দর মুহূর্তগুলো নষ্ট করুক। আমি তোমার কথা শুনতে চাই, বুঝতে চাই—আর নিজের ভুল হলে সেটা শুধরে নিতে চাই।</p>
-<p>এখনই সব ঠিক করে ফেলতে হবে এমন কোনো চাপ নেই। শুধু যখন মন চাইবে, আমার সঙ্গে একটু কথা বলো।</p>
-<p class="sign">অনেক আদর ও একরাশ সরি… ♡</p>
-</section>
-<p class="note">তোমার হাসিটাই সবচেয়ে সুন্দর। ♡</p>
+<button id="hug">Hug me ♡</button>
 </main>
 <script>
-const letter=document.getElementById('letter');
-document.getElementById('open').addEventListener('click',()=>{letter.classList.add('show');letter.scrollIntoView({behavior:'smooth',block:'center'});});
-document.getElementById('hug').addEventListener('click',()=>{const b=document.getElementById('hug');b.textContent='এই নাও, অনেকগুলো হাগ! 🤗';for(let i=0;i<12;i++){const h=document.createElement('span');h.className='heart';h.textContent=['♡','♥','✦'][i%3];h.style.left=Math.random()*100+'vw';h.style.animationDelay=(Math.random()*1.5)+'s';h.style.fontSize=(16+Math.random()*20)+'px';document.body.appendChild(h);setTimeout(()=>h.remove(),9000);}});
+document.getElementById('hug').addEventListener('click',()=>{
+ for(let i=0;i<18;i++){
+  const h=document.createElement('span');h.className='heart';h.textContent='♡';
+  h.style.left=Math.random()*100+'vw';h.style.animationDelay=Math.random()+'s';
+  h.style.fontSize=(18+Math.random()*24)+'px';document.body.appendChild(h);
+  setTimeout(()=>h.remove(),5000);
+ }
+});
 </script>
-</body></html>
+</body>
+</html>
